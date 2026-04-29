@@ -1,0 +1,56 @@
+[
+  {
+    "name": "arms_uid",
+    "value": "ffd0bf3d-ea2a-4b5c-bc2f-51a5570ed18e",
+    "domain": "login.taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "_samesite_flag_",
+    "value": "true",
+    "domain": ".taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "cookie2",
+    "value": "1f69b94ee04ad9c80386b9b7ef9247e9",
+    "domain": ".taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "3PcFlag",
+    "value": "1777011722636",
+    "domain": ".taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "cna",
+    "value": "C/pxIk9+EDgCAbeB0ir9fe/C",
+    "domain": ".taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "XSRF-TOKEN",
+    "value": "d524201a-daf3-4328-920c-f26a096de97e",
+    "domain": "login.taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "tfstk",
+    "value": "geA-xF0pDqURmhljX7DDtds1aD3mmxYPh38_tMjudnKv0n-kreYCR6KXx4SkR0-p9itSzJDy-6KpDhI5t_Ao9pIXcgxkEevYJF-vv9uPxMspxe9oofcMzU5FOenisfjEA_o2wMZhO_5boaxGFfcMzUzlPVYjsL0-z_sVA665djwf0NN5OTwSki_d7JZWA6gxkNbUVMw5P-ZfRisCO6tBlqQhcw1COHTjkw8uJfI-PaVphyWcK1wG0WNBMaBSnUsbOZRAyTI6PQFQOF7ReGT5c0dH9wXp2Tdmwl7JhFKVyHlaa_6pFd1W9chRGFJDVZKIXJIXBQRdIQnTQgOPYhCWHmNROsQ9JOvmRRIDdERAHQHg8ZRkRQWG1fr5xKY99wdEYjK9P3p1CQZR4XOM6xMUjGQ3Fq3YLJW5u4gw4i6SDredkG0PbJyFLr7Ajqh8LJW52ZIizueULtGV.",
+    "domain": ".taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "_tb_token_",
+    "value": "5ff79b8805815",
+    "domain": ".taobao.com",
+    "path": "/"
+  },
+  {
+    "name": "t",
+    "value": "11da765d7807e313d1fe3eb025344c1d",
+    "domain": ".taobao.com",
+    "path": "/"
+  }
+]

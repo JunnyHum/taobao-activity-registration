@@ -1,0 +1,26 @@
+{
+  "paths": {
+    "biz_data_dirs": [
+      "~/Desktop/活动报名8折商品/",
+      "~/Desktop/淘宝店铺/生意参谋数据/"
+    ],
+    "sg_price_table": "~/Desktop/淘宝店铺/店铺商品表/SG网红店商品表.xlsx",
+    "archive_dir": "~/Desktop/淘宝店铺/归档/"
+  },
+  "settings": {
+    "city": "上海",
+    "data_mode": "auto",
+    "crawler_delay": [2, 5],
+    "weights": {
+      "sales": 0.45,
+      "visitors": 0.35,
+      "stock": 0.20,
+      "season": 0.15
+    }
+  },
+  "auth": {
+    "username": "",
+    "session_cookie": "",
+    "last_run": null
+  }
+}
